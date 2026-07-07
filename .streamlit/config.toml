@@ -1,0 +1,5 @@
+[server]
+# Torch + Streamlit file watcher can throw noisy runtime errors on Windows.
+# Disabling it avoids the "no running event loop" / torch.classes __path__ issues.
+fileWatcherType = "none"
+
